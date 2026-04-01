@@ -1,0 +1,124 @@
+.footer {
+  margin-top: 4rem;
+  background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+  color: #94a3b8;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  padding: 3.5rem clamp(1rem, 3vw, 2rem) 1.5rem;
+  box-shadow: none;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.footer-title {
+  font-size: 1.35rem;
+  margin-bottom: 0.85rem;
+  background: linear-gradient(120deg, #5eead4 0%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.footer-title.small {
+  font-size: 1rem;
+  color: #e2e8f0;
+  -webkit-text-fill-color: #e2e8f0;
+  background: none;
+  font-weight: 600;
+}
+
+.footer-text {
+  color: #94a3b8;
+  margin-bottom: 1.25rem;
+  max-width: 90%;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+  transition: var(--transition-smooth);
+}
+
+.social-icon:hover {
+  background: rgba(13, 148, 136, 0.25);
+  border-color: rgba(94, 234, 212, 0.4);
+  color: #5eead4;
+  transform: translateY(-2px);
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 0.65rem;
+}
+
+.footer-links a {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.footer-links a:hover {
+  color: #5eead4;
+  padding-left: 4px;
+}
+
+.contact-info {
+  list-style: none;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: #94a3b8;
+  margin-bottom: 0.65rem;
+  font-size: 0.92rem;
+}
+
+.contact-icon {
+  color: #5eead4;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
